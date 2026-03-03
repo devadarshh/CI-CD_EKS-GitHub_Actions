@@ -339,8 +339,6 @@ Want to contribute? Here’s how:
 
 ---
 
-## **⭐ Support & Author**  
-
 ## **⭐ Hit the Star!**  
 
 If you find this repository helpful and plan to use it for learning, please consider giving it a star ⭐. Your support motivates me to keep improving and adding more valuable content! 🚀  
